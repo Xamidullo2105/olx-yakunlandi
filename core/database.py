@@ -115,9 +115,9 @@ def execute_query(
         query: SQL query string to execute
         params: Query parameters for safe parameterized queries (tuple or dict)
         fetch: Determines return behavior:
-               - "one": Returns single row using fetchone()
-               - "all": Returns all rows using fetchall()
-               - None: Executes query without returning results (for INSERT/UPDATE/DELETE)
+            - "one": Returns single row using fetchone()
+            - "all": Returns all rows using fetchall()
+            - None: Executes query without returning results (for INSERT/UPDATE/DELETE)
 
     Returns:
         DictRow | None | list[tuple[Any, ...]]:

@@ -34,7 +34,7 @@ class AuthQueries:
     def add_user(params: tuple) -> None | bool:
         try:
             query = """INSERT INTO users (full_name, phone_number, password)
-                       VALUES (%s, %s, %s)
+                    VALUES (%s, %s, %s)
                     """
 
             execute_query(query=query, params=params)
@@ -59,7 +59,7 @@ class AuthQueries:
     def add_code(phone_number, code) -> None | bool:
         try:
             query = """INSERT INTO codes (phone_number, code)
-                       VALUES (%s, %s)
+                    VALUES (%s, %s)
                     """
             params = (phone_number, code,)
             execute_query(query=query, params=params)
